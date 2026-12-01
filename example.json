@@ -1,0 +1,22 @@
+{
+  "request": {
+    "duration": 120,
+    "break_seconds": 15,
+    "target": 50,
+    "blocked": [
+      {
+        "start": 45,
+        "end": 60
+      },
+      {
+        "start": 70,
+        "end": 90
+      }
+    ]
+  },
+  "result": {
+    "start": 30,
+    "end": 45,
+    "distance_seconds": 20
+  }
+}
